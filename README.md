@@ -1,5 +1,5 @@
 # Open Folder Plugin
-Abre a pasta da nota atual.
+Open current note folder.
 
 Siyuan Plugin – Open Folder
-Este plugin adiciona ao Siyuan a funcionalidade de abrir diretamente a pasta local da nota selecionada no gerenciador de arquivos do sistema.
+This plugin adds a shortcut in Siyuan to quickly open the local folder of the currently selected note in your system’s file explorer. With a single keymap entry, you can jump directly to the directory
