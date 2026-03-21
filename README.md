@@ -7,6 +7,9 @@ This plugin adds a shortcut in Siyuan to quickly open the local folder of the cu
 **How to use**
 
 1.Download and unzip the files in .../data/plugins/
+
 2.Enable the plugin in the Settings>Maketplace
+
 3.Create your shorcut: Settings>Keymap>open-folder and define your prefered key
+
 4.Select your note and press the shorcut to open the current note folder and access the files
