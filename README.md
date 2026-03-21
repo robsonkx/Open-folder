@@ -13,3 +13,13 @@ This plugin adds a shortcut in Siyuan to quickly open the local folder of the cu
 3.Create your shorcut: Settings>Keymap>open-folder and define your prefered key
 
 4.Select your note and press the shorcut to open the current note folder and access the files
+
+## 📞 Support & Feedback
+
+Issues or suggestions:
+
+https://github.com/robsonkx/Siyuan-Open-Folder-shortcut-Plugin
+
+## 📄 License
+
+MIT License
