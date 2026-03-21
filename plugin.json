@@ -1,0 +1,23 @@
+{
+  "name": "open-folder",
+  "author": "robson",
+  "version": "0.0.1",
+  "minAppVersion": "2.9.0", 
+  "displayName": {
+    "default": "Open Folder",
+  "icon": "icon.png"
+  },
+  "description": {
+    "default": "Open current note folder"
+  },
+  "main": "index.js",
+  "type": "module",
+  "i18n": {
+    "en_US": {
+      "openFolder": "Open Folder"
+    },
+    "pt_BR": {
+      "openFolder": "Abrir Pasta"
+    }
+  }
+}

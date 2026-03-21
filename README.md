@@ -1,6 +1,5 @@
-**Create a shortcut to open the current SiYuan editor folder**
+# Open Folder Plugin
+Abre a pasta da nota atual.
 
-1.Download this plugin and unzip inside plugin folder: ex: ".../data/plugins/"
-2.Open "Notebook>Settings>Keymap" serach for "openfolder" 
-3.Define your shortcut as your preference
-4.Maybe restar SiYuan can be required
+Siyuan Plugin – Open Folder
+Este plugin adiciona ao Siyuan a funcionalidade de abrir diretamente a pasta local da nota selecionada no gerenciador de arquivos do sistema.
